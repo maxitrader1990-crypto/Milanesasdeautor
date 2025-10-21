@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Oficial - Milanesas de Autor</title>
+    <!-- Carga de Tailwind CSS para el diseño -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y colores de marca -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Color principal: Verde Oliva Oscuro */
+        .color-autor {
+            background-color: #386641; 
+        }
+        /* Color secundario: Beige Claro */
+        .color-fondo-claro {
+            background-color: #f7f3e8;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 min-h-screen text-gray-100 antialiased">
+
+    <!-- CABECERA PRINCIPAL -->
+    <header class="color-autor text-white py-10 px-4 shadow-xl rounded-b-xl">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Título principal -->
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2">
+                MILANESAS DE AUTOR
+            </h1>
+            <!-- Subtítulo de la ubicación y concepto -->
+            <p class="text-lg sm:text-xl font-light text-gray-200">
+                El Sello Gourmet en Puerto Madryn
+            </p>
+            <div class="mt-4 border-b border-gray-500 w-24 mx-auto"></div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8">
+
+        <!-- SECCIÓN 1: MILANESAS RELLENAS (15 Sabores) -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-6 text-green-400">
+                MILANESAS RELLENAS
+            </h2>
+            <p class="text-center text-gray-400 mb-8 italic">
+                Todas listas para hornear y con crocancia garantizada.
+            </p>
+
+            <!-- SUBSECCIÓN: CLÁSICAS GOURMET (Precio Base) -->
+            <h3 class="text-2xl font-semibold mb-4 text-gray-200 border-b border-gray-700 pb-2">
+                CLÁSICAS GOURMET <span class="text-lg font-normal text-green-400">($ Base)</span>
+            </h3>
+
+            <!-- Contenedor de la cuadrícula de clásicas (responsive) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-8">
+
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">1. Jamón y Mozzarella</p>
+                    <p class="text-gray-400 text-sm">El clásico que no falla, con jamón natural y mozzarella de primera.</p>
+                </div>
+                
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">2. Napolitana</p>
+                    <p class="text-gray-400 text-sm">Salsa de tomate casera, ajo fresco y orégano, gratinada con mozzarella.</p>
+                </div>
+
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">3. Cuatro Quesos</p>
+                    <p class="text-gray-400 text-sm">Mozza, Parmesano, Provolone y un toque suave de Roquefort.</p>
+                </div>
+
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">4. Fugazza con Mozzarella</p>
+                    <p class="text-gray-400 text-sm">Cebolla caramelizada en reducción balsámica y abundante queso.</p>
+                </div>
+                
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">5. Cheddar y Bacon</p>
+                    <p class="text-gray-400 text-sm">El cremoso queso Cheddar, coronado con crujientes trozos de panceta ahumada.</p>
+                </div>
+
+                <!-- Ítem de Milanesa -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md hover:bg-gray-700 transition duration-300">
+                    <p class="text-xl font-bold text-white">6. Huevo Frito a Caballo</p>
+                    <p class="text-gray-400 text-sm">Rellena de Jamón y Queso, con el huevo duro en láminas. (El clásico de Milanesa a Caballo).</p>
+                </div>
+
+            </div> <!-- Fin de Clásicas -->
+
+
+            <!-- SUBSECCIÓN: MILANESAS DE AUTOR (+ Adicional Gourmet) -->
+            <h3 class="text-2xl font-semibold mt-10 mb-4 text-gray-200 border-b border-gray-700 pb-2">
+                SABORES DE AUTOR <span class="text-lg font-normal text-green-400">(¡Nuestros imperdibles!)</span>
+            </h3>
+
+            <!-- Contenedor de la cuadrícula de autor (responsive) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-8">
+                
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">7. Roquefort, Pera y Nuez</p>
+                    <p class="text-gray-300 text-sm">La combinación agridulce que enamora. Queso azul, pera fresca y nueces tostadas.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">8. Cabra, Miel y Romero</p>
+                    <p class="text-gray-300 text-sm">Queso de cabra fundido, con un toque de miel pura y aroma a romero fresco.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">9. Pesto y Tomate Seco</p>
+                    <p class="text-gray-300 text-sm">El pesto artesanal combina con el dulzor del tomate seco en aceite de oliva.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">10. Champiñones y Crema</p>
+                    <p class="text-gray-300 text-sm">Hongos salteados en manteca, con una suave salsa de crema y ciboulette.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">11. Criolla (La Argentina)</p>
+                    <p class="text-gray-300 text-sm">Morrón asado, cebolla caramelizada, rodajas de huevo duro y especias criollas.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">12. Mediterránea</p>
+                    <p class="text-gray-300 text-sm">Rúcula fresca, tomate cherry confitado, queso Parmesano rallado y un chorrito de oliva.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">13. Americana BBQ</p>
+                    <p class="text-gray-300 text-sm">Salsa BBQ ahumada, carne deshilachada y aros de cebolla crispy.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">14. Provoleta Fundida</p>
+                    <p class="text-gray-300 text-sm">El sabor ahumado y fuerte del queso Provolone, fundido a la perfección.</p>
+                </div>
+
+                <!-- Ítem de Autor -->
+                <div class="bg-gray-700 p-4 rounded-lg shadow-xl border-l-4 border-green-500">
+                    <p class="text-xl font-bold text-green-400">15. Veggie Ricota y Espinaca</p>
+                    <p class="text-gray-300 text-sm">Para los amantes de lo vegetal: Relleno cremoso de ricota, espinaca y nuez moscada.</p>
+                </div>
+
+            </div> <!-- Fin de Sabores de Autor -->
+        </section>
+
+        <!-- SECCIÓN 2: MILANESAS PIZZA -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-6 text-green-400">
+                PIZZAS DE AUTOR
+            </h2>
+            <p class="text-center text-gray-400 mb-8 italic">
+                Nuestras milanesas gigantes, coronadas con los sabores más pedidos.
+            </p>
+
+            <!-- Contenedor simple para Pizzas -->
+            <div class="space-y-4">
+                <!-- Ítem de Pizza -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md border-l-2 border-green-600">
+                    <p class="text-xl font-bold text-white">Muzzarella Clásica</p>
+                    <p class="text-gray-400 text-sm">Salsa de tomate de la huerta, mucha mozzarella y un toque de orégano.</p>
+                </div>
+
+                <!-- Ítem de Pizza -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md border-l-2 border-green-600">
+                    <p class="text-xl font-bold text-white">Napolitana</p>
+                    <p class="text-gray-400 text-sm">Muzzarella, rodajas de tomate fresco, ajo y perejil.</p>
+                </div>
+
+                <!-- Ítem de Pizza -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md border-l-2 border-green-600">
+                    <p class="text-xl font-bold text-white">Jamón y Morrón</p>
+                    <p class="text-gray-400 text-sm">La combinación perfecta de jamón natural y morrones asados.</p>
+                </div>
+
+                <!-- Ítem de Pizza -->
+                <div class="bg-gray-800 p-4 rounded-lg shadow-md border-l-2 border-green-600">
+                    <p class="text-xl font-bold text-white">Fugazza</p>
+                    <p class="text-gray-400 text-sm">Abundante cebolla, aceite de oliva y un colchón de queso.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER Y CALL TO ACTION -->
+    <footer class="color-autor text-white py-6 mt-10 rounded-t-xl">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <p class="text-xl font-bold mb-2">¡Hacé tu pedido ahora!</p>
+            <p class="text-gray-200 mb-4">Envío exclusivo a Puerto Madryn.</p>
+            <!-- CTA a WhatsApp con número predeterminado (puedes cambiarlo) -->
+            <a href="https://wa.me/2804976552" target="_blank" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition duration-300 shadow-lg transform hover:scale-105">
+                PEDIR POR WHATSAPP 🛵
+            </a>
+            <p class="text-sm mt-4 text-gray-300">&copy; Milanesas de Autor | Ready-to-Cook Gourmet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
